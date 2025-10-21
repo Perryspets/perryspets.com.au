@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Perry's Pets and Livestock for professional livestock services. Shearing, livestock sitting services. Text preferred: 0412 649 028">
+    <title>Contact Us | Perry's Pets and Livestock</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../images/icon.png">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/contact.css">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Global Header -->
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <a href="../index.html" class="logo">
+                        <img src="../images/logo.png" alt="Perry's Pets and Livestock">
+                        <span class="logo-text">Perry's Pets & Livestock</span>
+                    </a>
+                    
+                    <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    
+                    <ul class="nav-menu">
+                        <li><a href="../index.html" class="nav-link">Home</a></li>
+                        <li><a href="shearing.html" class="nav-link">Shearing Services</a></li>
+                        <li><a href="livestock-sitting.html" class="nav-link">Livestock Sitting</a></li>
+                        <li><a href="contact.html" class="nav-link active cta-button">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="contact-hero">
+        <div class="container">
+            <h1>Get in Touch</h1>
+            <p>Contact us for professional livestock services across NSW</p>
+            <div class="quick-contacts">
+                <a href="sms:0412649028" class="quick-contact">
+                    <span class="icon">📱</span>
+                    <span>0412 649 028</span>
+                </a>
+                <a href="mailto:perryspetsandlivestock@gmail.com" class="quick-contact">
+                    <span class="icon">✉️</span>
+                    <span>Email Us</span>
+                </a>
+                <div class="quick-contact">
+                    <span class="icon">⏰</span>
+                    <span>Mon-Fri 8am-4pm</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="contact-content">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <form name="booking-enquiry" id="booking-enquiry" class="contact-form" netlify netlify-honeypot="bot-field">
+                        <!-- Hidden field for spam protection -->
+                        <p style="display: none;">
+                            <label>Don't fill this out if you're human: <input name="bot-field" /></label>
+                        </p>
+                        
+                        <h2>Booking Enquiry Form</h2>
+                        <p class="form-intro">Complete the form below and we'll get back to you within 24 hours</p>
+                        
+                        <!-- Your Information -->
+                        <div class="form-section">
+                            <h3>Your Information</h3>
+                            
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" class="form-control" required>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" name="email" class="form-control" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="phone">Phone Number *</label>
+                                    <input type="tel" id="phone" name="phone" class="form-control" required>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Service Details -->
+                        <div class="form-section">
+                            <h3>Service Details</h3>
+                            
+                            <div class="form-group">
+                                <label for="service">Service Required *</label>
+                                <select id="service" name="service" class="form-control" required>
+                                    <option value="">Please Select...</option>
+                                    <optgroup label="Shearing services">
+                                        <option value="shearing">Shearing</option>
+                                        <option value="hoof-trimming">Hoof trimming</option>
+                                        <option value="vaccinations">Vaccinations, drenching, tick management</option>
+                                        <option value="full-service">Full service (all of the above)</option>
+                                    </optgroup>
+                                    <optgroup label="Livestock Sitting">
+                                        <option value="daily-farm-care">Daily Farm Care</option>
+                                        <option value="holiday-sitting">Holiday Sitting</option>
+                                        <option value="livestock-transport">Livestock transport</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="address">Property *</label>
+                                <input type="text" id="address" name="address" class="form-control" required>
+                                <small>We service up to 150km from Central Coast</small>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="date">Preferred Date *</label>
+                                    <input type="date" id="date" name="date" class="form-control" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="time">Preferred Time *</label>
+                                    <input type="time" id="time" name="time" class="form-control" required>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Additional Information -->
+                        <div class="form-section">
+                            <h3>Additional Information</h3>
+                            
+                            <div class="form-group">
+                                <label for="animals">Number & Type of Animals *</label>
+                                <input type="text" id="animals" name="animals" class="form-control" required placeholder="e.g., 20 sheep, 5 alpacas">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Message/Special Requirements *</label>
+                                <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
+                            </div>
+                        </div>
+                        
+                        <!-- Final Details -->
+                        <div class="form-section">
+                            <h3>Final Details</h3>
+                            
+                            <div class="form-group">
+                                <label for="hear">How did you hear about us? *</label>
+                                <select id="hear" name="hear" class="form-control" required>
+                                    <option value="">Please Select...</option>
+                                    <option value="google">Google Search</option>
+                                    <option value="facebook">Facebook</option>
+                                    <option value="instagram">Instagram</option>
+                                    <option value="word-of-mouth">Word of Mouth</option>
+                                    <option value="market">Market/Event</option>
+                                    <option value="repeat">Repeat Customer</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <!-- Submit -->
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary btn-large">Send Enquiry</button>
+                            <p class="form-note">We'll respond within 24 hours during business days</p>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- Contact Information -->
+                <div class="contact-info-wrapper">
+                    <div class="info-card">
+                        <h3>Contact Information</h3>
+                        
+                        <div class="info-item">
+                            <span class="info-icon">📱</span>
+                            <div>
+                                <strong>Text</strong>
+                                <p>0412 649 028</p>
+                                <small>Text is our preferred contact method</small>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <span class="info-icon">✉️</span>
+                            <div>
+                                <strong>Email</strong>
+                                <p>perryspetsandlivestock@gmail.com</p>
+                                <small>We'll reply within 24 hours</small>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <span class="info-icon">📍</span>
+                            <div>
+                                <strong>Location</strong>
+                                <p>Kariong, NSW 2250</p>
+                                <small>Servicing up to 150km radius</small>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <span class="info-icon">🏢</span>
+                            <div>
+                                <strong>ABN</strong>
+                                <p>49 558 318 271</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3>About Us</h3>
+                        <p>After being taught the ropes of the industry by my grandfather, shearing and animal handling has been a passion of mine for over 20 years. Now with my partner supporting me, we are ready to go out on our own and help our local hobby farmers.</p>
+                    </div>
+                    
+                    <div class="info-card social-card">
+                        <h3>Follow Us</h3>
+                        <a href="#" class="social-btn">
+                            <span>📘</span>
+                            Facebook
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Areas Section -->
+    <section class="service-areas">
+        <div class="container">
+            <h2 class="section-title">We Service These Regions</h2>
+            
+            <div class="regions-grid">
+                <div class="region">
+                    <span class="region-icon">🏙️</span>
+                    <h4>Greater Sydney Basin</h4>
+                    <p>Complete coverage from the Coast to the Blue Mountains</p>
+                </div>
+                <div class="region">
+                    <span class="region-icon">⛰️</span>
+                    <h4>Southern Highlands</h4>
+                    <p>Bargo to Bowral</p>
+                </div>
+                <div class="region">
+                    <span class="region-icon">🏖️</span>
+                    <h4>Coastal Regions</h4>
+                    <p>Illawarra, South Coast, Central Coast to Newcastle</p>
+                </div>
+                <div class="region">
+                    <span class="region-icon">🍇</span>
+                    <h4>Hunter Valley</h4>
+                    <p>Complete Hunter region and Mid North Coast</p>
+                </div>
+                <div class="region">
+                    <span class="region-icon">🌾</span>
+                    <h4>Regional NSW</h4>
+                    <p>Up to 150km radius</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="contact-faq">
+        <div class="container">
+            <h2 class="section-title">Common Questions</h2>
+            
+            <div class="faq-grid">
+                <div class="faq-card">
+                    <h4>How quickly can you respond?</h4>
+                    <p>During the day we are usually out on jobs or in rural areas with poor reception, this may not always be possible, please text or fill out the contact sheet and we will get back to you. We will aim to respond to all enquiries within 24 hours.</p>
+                </div>
+                <div class="faq-card">
+                    <h4>Do you provide free quotes?</h4>
+                    <p>Yes! All quotes are free and come with no obligation. We'll provide detailed pricing based on your needs.</p>
+                </div>
+                <div class="faq-card">
+                    <h4>What's your cancellation policy?</h4>
+                    <p>We understand plans change. Please give us 48 hours notice for regular services, 7 days for events.</p>
+                </div>
+                <div class="faq-card">
+                    <h4>Do you travel to remote areas?</h4>
+                    <p>Yes, we service properties up to 150km from the Central Coast. Travel fees will apply.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="contact-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Need Immediate Assistance?</h2>
+                <p>Text is our preferred contact method</p>
+                <a href="sms:0412649028" class="btn btn-primary btn-large">📱 Message Now: 0412 649 028</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>About Us</h4>
+                    <p>Perry's Pets and Livestock is a small family-run business serving the Central Coast, Sydney, Newcastle, Hunter Valley and beyond.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Our Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="shearing.html">Shearing Services</a></li>
+                        <li><a href="livestock-sitting.html">Livestock Sitting</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li>📱 0412 649 028 (Text preferred)</li>
+                        <li>✉️ perryspetsandlivestock@gmail.com</li>
+                        <li>📍 Kariong, NSW 2250</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Business Details</h4>
+                    <p>ABN: 49 558 318 271</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Perry's Pets and Livestock. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../js/global.js"></script>
+    <script src="../js/contact.js"></script>
+</body>
+</html>
